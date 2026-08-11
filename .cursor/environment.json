@@ -1,0 +1,17 @@
+{
+  "name": "daily_chat",
+  "install": "npm ci",
+  "terminals": [
+    {
+      "name": "server",
+      "command": "npm start",
+      "description": "Runs the daily_chat web/Socket.IO server on port 3000."
+    }
+  ],
+  "ports": [
+    {
+      "name": "web",
+      "port": 3000
+    }
+  ]
+}
