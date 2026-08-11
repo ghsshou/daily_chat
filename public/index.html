@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>daily_chat</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="app-header">
+        <div class="brand">
+          <span class="logo">💬</span>
+          <div>
+            <h1>daily_chat</h1>
+            <p class="tagline">A fresh conversation, every day.</p>
+          </div>
+        </div>
+        <div class="presence">
+          <span class="dot" id="status-dot"></span>
+          <span id="presence-count">0 online</span>
+        </div>
+      </header>
+
+      <main id="chat" class="chat">
+        <ul id="messages" class="messages"></ul>
+      </main>
+
+      <form id="composer" class="composer">
+        <input
+          id="name-input"
+          class="name-input"
+          type="text"
+          placeholder="Your name"
+          maxlength="40"
+          autocomplete="off"
+        />
+        <input
+          id="message-input"
+          class="message-input"
+          type="text"
+          placeholder="Type a message…"
+          maxlength="2000"
+          autocomplete="off"
+        />
+        <button id="send-button" type="submit">Send</button>
+      </form>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>
